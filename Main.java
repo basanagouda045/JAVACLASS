@@ -21,6 +21,8 @@ public class Main {
         
         father f1 = new father("bassu");
         f1.display();
+
+        f1.name ="siddu";
     }
     
 }
